@@ -1,0 +1,17 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us</title>
+    <link rel="stylesheet" href="{% static 'bookmodule/styles.css' %}">
+</head>
+<body>
+    <div class="topnav">
+        <a href="{% url 'books.index' %}">Home</a>
+        <a href="{% url 'books.list_books' %}">List Books</a>
+        <a class="active" href="{% url 'books.aboutus' %}">About Us</a>
+    </div>
+    <h1>About Us</h1>
+    <p>This is a library system project created for CS471 Lab.</p>
+</body>
+</html>

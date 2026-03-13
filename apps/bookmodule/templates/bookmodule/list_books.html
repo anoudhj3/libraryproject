@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>List Books</title>
+    <link rel="stylesheet" href="{% static 'bookmodule/styles.css' %}">
+</head>
+<body>
+    <div class="topnav">
+        <a href="{% url 'books.index' %}">Home</a>
+        <a class="active" href="{% url 'books.list_books' %}">List Books</a>
+        <a href="{% url 'books.aboutus' %}">About Us</a>
+    </div>
+
+    <h1>Our Books</h1>
+    <p>Click on a book cover to see its details:</p>
+    
+    <div style="display: flex; gap: 20px;">
+        <div>
+            <a href="{% url 'books.viewbook' 123 %}">
+                <img src="{% static 'bookmodule/book1.jpg' %}" width="150" alt="Book 1">
+            </a>
+            <br>
+            <span>Continuous Delivery</span>
+        </div>
+
+        <div>
+            <a href="{% url 'books.viewbook' 456 %}">
+                <img src="{% static 'bookmodule/book2.jpg' %}" width="150" alt="Book 2">
+            </a>
+            <br>
+            <span>Reverse Engineering</span>
+        </div>
+
+        <div>
+            <img src="{% static 'bookmodule/book3.jpg' %}" width="150" alt="Book 3">
+            <br>
+            <span>Coming Soon</span>
+        </div>
+    </div>
+</body>
+</html>

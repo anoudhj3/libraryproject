@@ -1,1 +1,40 @@
-<h1>Hello from {{ name }}!</h1>
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Project</title>
+    <link rel="stylesheet" href="{% static 'bookmodule/styles.css' %}">
+</head>
+<body>
+    <div class="topnav">
+        <a class="active" href="{% url 'books.index' %}">Home</a>
+        <a href="{% url 'books.list_books' %}">List Books</a>
+        <a href="{% url 'books.aboutus' %}">About Us</a>
+    </div>
+
+    <img src="{% static 'bookmodule/qu-icon.png' %}" width="150" height="150" alt="QU Logo">
+
+    <h1>Welcome to our Library</h1>
+    
+    <div>
+        <a href="https://www.google.com">Google</a> | 
+        <a href="https://www.yahoo.com">Yahoo</a> | 
+        <a href="https://www.bing.com">Bing</a>
+    </div>
+
+    <hr>
+
+    <p>Go to <a href="#section2">Section 2</a></p>
+
+    <div style="height: 600px;">
+        <h2>Section 1</h2>
+        <p>This is some content for section 1...</p>
+    </div>
+
+    <div id="section2">
+        <h2>Section 2</h2>
+        <p>You have jumped to section 2!</p>
+    </div>
+
+</body>
+</html>
